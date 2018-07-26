@@ -1,6 +1,6 @@
 |    |[WebCatalog](https://getwebcatalog.com)|[Fluid](https://fluidapp.com)|[Nativefier](https://github.com/jiahaog/nativefier)|
 |--- |--- |---| ---|
-|Supported platforms|x||
+|Supported platforms|macOS + Windows + Linux| macOS | macOS + Windows + Linux |
 |Engine|Juli (Electron), Chrome, Chromium or Firefox|Safari|Electron|
 |Size (each app generated)|~250 KB|~8 MB|~130 MB|
 |WebExtensions| | x | x |
