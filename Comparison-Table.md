@@ -1,4 +1,4 @@
-|    |WebCatalog|Fluid|Nativefier|
+|    |[WebCatalog](https://getwebcatalog.com)|[Fluid](https://fluidapp.com)|[Nativefier](https://github.com/jiahaog/nativefier)|
 |--- |--- |---| ---|
 |Supported platforms|x||
 |Engine|Juli (Electron), Chrome, Chromium or Firefox|Safari|Electron|
