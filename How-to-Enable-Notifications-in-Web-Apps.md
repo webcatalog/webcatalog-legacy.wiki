@@ -1,0 +1,20 @@
+WebCatalog supports notifications out of the box but for certain web apps, you'll need to activate notifications manually via web app settings. Here is a list of how you can enable notifications in some popular web apps.
+
+### Gmail
+Learn more at https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DDesktop&hl=en
+
+### Google Drive
+Learn more at https://support.google.com/drive/answer/6318501?co=GENIE.Platform%3DDesktop&hl=en
+
+### Messenger
+1. On your computer, open Messenger.
+2. In the top right, click ![Settings](https://user-images.githubusercontent.com/1548835/80781007-1400a600-8b9b-11ea-88e8-278d2c18939c.png) and then Settings.
+3. Check the "Desktop notifications enabled" box.
+
+### Outlook
+1. On your computer, open Outlook.
+2. In the top right, click ![Settings](https://user-images.githubusercontent.com/1548835/80781007-1400a600-8b9b-11ea-88e8-278d2c18939c.png).
+3. Switch one the "Desktop notifications" option.
+![outlook-notifications](https://user-images.githubusercontent.com/1548835/80781003-12cf7900-8b9b-11ea-940d-43f23704f24f.png)
+
+If the web app you are using is not listed here and notifications are not working as expected, feel free to [look it up](https://en.lmgtfy.com/?q=how+to+enable+notifications+for+x) or [contact us](https://atomery.com/support).
