@@ -1,4 +1,4 @@
-[WebCatalog](https://webcatalogapp.com) and [Singlebox](https://singleboxapp.com) supports notifications out of the box but for certain web apps, you will need to activate notifications manually via web app settings. Here is a list of how you can enable notifications in some popular web apps.
+[WebCatalog](https://webcatalogapp.com) and [Singlebox](https://singleboxapp.com) support notifications out of the box. But for certain web apps, you will need to activate notifications manually via their web app settings. Here is a list of how you can enable notifications in some popular web apps.
 
 ### Gmail
 Learn more at https://support.google.com/mail/answer/1075549?co=GENIE.Platform%3DDesktop&hl=en
