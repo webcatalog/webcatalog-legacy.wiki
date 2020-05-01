@@ -1,1 +1,1 @@
-Welcome to the webcatalog wiki!
+Welcome to the WebCatalog wiki!
