@@ -2,8 +2,8 @@ On Windows, to generate apps, [WebCatalog](https://webcatalogapp.com) requires y
 
 If you are running **Windows 7**, you will need to install the required versions of .NET Framework (4.5+) and Powershell (3+) manually. You can use the following links and follow the instructions to install the packages:
 - .NET Framework (latest): https://dotnet.microsoft.com/
+- Powershell 4: https://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx
 - Powershell 3: https://www.microsoft.com/en-us/download/details.aspx?id=34595
-- Powershell 4: https://www.microsoft.com/en-us/download/details.aspx?id=40855
 
 ### FAQs
 ##### Determine which .NET Framework versions are installed
