@@ -1,3 +1,5 @@
-[WebCatalog](https://webcatalogapp.com) and [Singlebox](https://singleboxapp.com) let you inject custom Javascript code into web apps to allow a variety of extensions, including user interface modifications, notification enhancements and more.
+[WebCatalog](https://webcatalo.app), [Singlebox](https://singlebox.app) and [Clovery](https://clovery.app) let you inject custom Javascript code into web apps to allow a variety of use cases, including user interface modifications, notification enhancements and more.
 
-_To be updated..._
+In addition to standard web APIs, we provide an additional set of APIs:
+
+`window.webcatalog.setBadge(count: number)`: Set badge count. For example: `window.webcatalog.setBadge(10)`.
