@@ -2,4 +2,4 @@
 
 In addition to standard web APIs, we provide an additional set of APIs:
 
-`window.webcatalog.setBadge(count: number)`: Set badge count. For example: `window.webcatalog.setBadge(10)`.
+`window.webcatalog.setBadgeCount(count: number)`: Set badge count. For example: `window.webcatalog.setBadgeCount(10)`.
