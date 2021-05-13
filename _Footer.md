@@ -1,1 +1,1 @@
-© Atomery.
+© WebCatalog Ltd.
